@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student course registration portal</title>
+</head>
+<body>
+    <header>
+        <h1>student course registration</h1>
+        <img src="./download.jpeg" alt="plp picture">
+        <p>welcome to the official portal for course registration of the year 2025</p>
+    </header>
+    <main>
+        <section>
+            <h2>steps to complete registration</h2>
+        <ol>
+            <li>fill in the form with the correct details</li>
+            <li>select the preffered course</li>
+            <li>submit and wait for confirmation</li>
+        </ol>
+        </section>
+
+        <section>
+            <h2>available courses</h2>
+            <table border="1" cellpadding="10" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>course name</th>
+                        <th>course code</th>
+                        <th>start date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>introduction to programming</td>
+                        <td>cs101</td>
+                        <td>14<sup>th</sup> august 2025</td>
+                    </tr>
+                    <tr>
+                        <td>web develobment</td>
+                        <td>wd101</td>
+                        <td>14<sup>th</sup> august 2025</td>
+                    </tr>
+                    <tr>
+                        <td>python programming</td>
+                        <td>py201</td>
+                        <td>14<sup>th</sup> august 2025</td>
+                    </tr>
+                    <tr>
+                        <td>my sql and database management</td>
+                        <td>db301</td>
+                        <td>14<sup>th</sup> august 2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section>
+            <h2>registration form</h2>
+            <form action="#" method="post"></form>
+
+            <fieldset>
+                <legend>student information</legend>
+                <label for="student name">student name:</label>
+                <input type="text" id="student name" name="student name" placeholder="enter your full names" ><br>
+
+                <label for="email">email:</label>
+                <input type="email" id="email" name="email" placeholder="enter your email" autocomplete="email" required><br>
+
+                <label for="admission number">admission number</label>
+                <input type="number" id="admission number" name="admission number" placeholder="enter admission number" required><br>
+
+                <label for="dob">date of birth</label>
+                <input type="date" id="dob" name="dob"><br>
+                <label for="course">select course</label>
+                <select name="course" id="course" required>
+                    <option value="">select course</option>
+                    <option value="cs101">introduction to programming</option>
+                    <option value="wd101">web development</option>
+                    <option value="py201">python programming</option>
+                    <option value="db301">my sql and database management 
+                </select>
+            </fieldset>
+            <fieldset>
+                <label for="comment">why didi you choose this course</label>
+                <textarea name="comment" id="comment" placeholder="write a short reason"></textarea><br>
+                <label for="checkbox"  name ="agree">i confirm the information is correct</label>
+                <input type="checkbox" id="checkbox" name="agree" required>
+            </fieldset>
+            <button type="submit">submit</button>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 student registration portal</p>
+    </footer>
+</body>
+
+</html>
